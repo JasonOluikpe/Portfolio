@@ -222,8 +222,8 @@ def contact() -> None:
                     label('click to copy', 'clip-hint')
                 for name, href, desc in [
                     ('LinkedIn', PROFILE['linkedin'], 'Connect with me'),
-                    ('GitHub', PROFILE['github'], 'Browse the code'),
-                    ('Resume', PROFILE['resume'], 'PDF, one page'),
+                    ('GitHub', PROFILE['github'], 'My projects'),
+                    ('Resume', PROFILE['resume'], '2 Page PDF'),
                 ]:
                     with ui.link(target=href, new_tab=True).classes('card tilt social reveal'):
                         label(name, 'social-name')
