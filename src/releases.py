@@ -11,7 +11,7 @@ import threading
 import time
 import urllib.request
 
-REPO = 'JasonOluikpe/Portfolio'
+REPO = 'JasonOluikpe/BetterIDE-Releases'
 API_URL = f'https://api.github.com/repos/{REPO}/releases?per_page=30'
 
 # Which release file belongs to which platform (see BetterIDE's build.py).
@@ -22,8 +22,8 @@ PATTERNS = {
 
 # Used only if GitHub can't be reached and nothing has been cached yet.
 FALLBACK = {
-    'mac': f'https://github.com/{REPO}/releases/download/v1.4.4/BetterIDE-arm64-v1.4.4.dmg',
-    'windows': f'https://github.com/{REPO}/releases/download/v1.4.2/BetterIDE-1.4.2.zip',
+    'mac': f'https://github.com/{REPO}/releases/download/1.4.6/BetterIDE-arm64-v1.4.6.dmg',
+    'windows': f'https://github.com/{REPO}/releases/download/1.4.6/BetterIDE-x64-v1.4.6.zip',
 }
 
 CACHE_SECONDS = 600

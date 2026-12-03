@@ -214,7 +214,7 @@
         let releases = null;
         try { releases = JSON.parse(sessionStorage.getItem(key) || 'null'); } catch (e) {}
         if (!releases) {
-          const res = await fetch('https://api.github.com/repos/JasonOluikpe/Portfolio/releases?per_page=30');
+          const res = await fetch('https://api.github.com/repos/JasonOluikpe/BetterIDE-Releases/releases?per_page=30');
           if (!res.ok) return;
           releases = await res.json();
           try { sessionStorage.setItem(key, JSON.stringify(releases)); } catch (e) {}
