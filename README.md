@@ -1,5 +1,5 @@
 # Portfolio
-My website built with NiceGUI, hosted with Deplexo; fallback with GitHub Pages.
+My website built with NiceGUI, hosted with Deplexo, and fallback with GitHub Pages.
 
 
 https://jasonoluikpe.de.deplexo.com/
